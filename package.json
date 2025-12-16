@@ -1,0 +1,23 @@
+{
+  "name": "webby.c",
+  "version": "1.2014.3",
+  "description": "A tiny webserver for game development; Andreas Fredriksson (2012).",
+  "keywords": [
+    "c",
+    "library",
+    "webserver",
+    "http",
+    "development",
+    "game"
+  ],
+  "homepage": "https://github.com/nodef/webby.c#readme",
+  "bugs": {
+    "url": "https://github.com/nodef/webby.c/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nodef/webby.c.git"
+  },
+  "license": "BSD-2-Clause",
+  "main": "webby.h"
+}
